@@ -1,4 +1,4 @@
-# 📊 Prévision du chiffre d'affaires d'une chocolaterie : modélisation de séries temporelles avec SARIMAX
+#  Prévision du chiffre d'affaires d'une chocolaterie : modélisation de séries temporelles avec SARIMAX
 
 ## 1. Présentation du projet
 
