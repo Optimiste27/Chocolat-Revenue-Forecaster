@@ -1,6 +1,6 @@
 # Prévision de recettes quotidiennes avec ARIMA, SARIMA et SARIMAX
 
-Prévision de recettes quotidiennes (janvier 2018 à novembre 2022) : de l'ARIMA au SARIMAX avec variables promotionnelles et indicateur Black Friday, validation croisée temporelle et limites.
+Prévision de recettes quotidiennes d'un magasin de chocolaterie (janvier 2018 à novembre 2022) : de l'ARIMA au SARIMAX avec variables promotionnelles et indicateur Black Friday, validation croisée temporelle et limites.
 
 Projet d'apprentissage : il illustre une méthode, ce n'est pas un outil de décision. Réalisé dans le cadre du cours « Master Time Series Analysis and Forecasting with Python 2026 ».
 
