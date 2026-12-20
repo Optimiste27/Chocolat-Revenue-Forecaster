@@ -58,7 +58,7 @@ Python, pandas, numpy, statsmodels, scikit-learn et matplotlib. Exécuté dans G
 
 ## Contenu du dépôt
 
-- `arima_sarima_sarimax.ipynb` : analyse complète
+- `chocolate-revenue-forecaster.ipynb` : analyse complète
 - `sarimax_black_friday.png` : figure de la prévision avec Black Friday
 - Les données (`daily_revenue.csv`, `future_regressors.csv`) viennent du cours et ne sont pas redistribuées ici.
 
