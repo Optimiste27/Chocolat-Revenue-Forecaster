@@ -10,7 +10,7 @@ Projet d'apprentissage : il illustre une méthode, ce n'est pas un outil de déc
 - L'indicateur Black Friday réduit le RMSE d'environ 30 % et le MAE d'environ 13 % par rapport au SARIMAX sans événement. Le modèle capte le pic, mais pas la montée de la mi-novembre ni les jours qui le suivent.
 - Sur ce mois, la saisonnalité hebdomadaire seule n'améliore pas la prévision (7,54 M pour SARIMA contre 7,39 M pour ARIMA) : le gain vient des variables externes.
 
-![Prévision SARIMAX avec Black Friday](sarimax_black_friday.png)
+<img width="1389" height="490" alt="image" src="https://github.com/user-attachments/assets/24c58445-dbcc-4c55-be28-3f46f29bd4e5" />
 
 ## Données
 
